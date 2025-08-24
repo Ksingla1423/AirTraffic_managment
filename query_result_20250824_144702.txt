@@ -1,0 +1,25 @@
+
+============================================================
+FLIGHT QUERY RESULTS
+============================================================
+Timestamp: 2025-08-24 14:47:21
+Query: Find best slot for SpiceJet at 3 PM tomorrow
+
+INTENT: best_slot_for_flight
+
+ANSWER:
+Best slot: 2025-08-24 13:45:00 on RWY-14/32 → predicted dep delay 10.62 min, arr delay 13.12 min.
+
+DETAILS:
+{
+  "airline": "SpiceJet",
+  "runway": "RWY-14/32",
+  "slot": "2025-08-24 13:45:00",
+  "pred_dep_delay": 10.62,
+  "pred_arr_delay": 13.12,
+  "candidates_checked": 18
+}
+
+TABLE DATA:
+[]
+============================================================

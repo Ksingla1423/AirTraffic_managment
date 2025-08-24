@@ -1,0 +1,17 @@
+Flight Schedule Optimization Results
+=====================================
+
+Flights optimized: 300
+Time slots: 194
+Runways: 2
+Slot capacity: 2 flights per slot per runway
+
+Optimization Strategy:
+- Spread flights across time slots to reduce congestion
+- Apply efficiency gains from better scheduling (2 min per flight)
+- Add congestion penalties for crowded slots
+
+Results:
+- Original total delay: 2472.72 minutes
+- Optimized total delay: 2608.46 minutes
+- Delay reduction: -135.74 minutes (-5.5%)
